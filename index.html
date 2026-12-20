@@ -54,6 +54,10 @@
           <td style="padding:16px;width:100%;vertical-align:middle">
             <h2>News</h2>
             <ul class="news">
+              <li><strong>[2026-12]</strong> One paper (<a href="https://nvlabs.github.io/USDCraft/v1/">USDCraft</a>) is accepted to ICLR 2027.</li>
+              <li><strong>[2026-12]</strong> <a href="https://nvlabs.github.io/USDCraft/v2/">USDCraft v2</a> is released and open-sourced.</li>
+              <li><strong>[2026-10]</strong> <a href="https://arxiv.org/abs/2610.11322">USDCraft</a> is released on arXiv.</li>
+              <li><strong>[2026-09]</strong> <a href="https://pine-lab-ntu.github.io/facet-0/">Facet-0</a> is released on arXiv.</li>
               <li><strong>[2025-07]</strong> One paper (ManiGaussian++) is accepted to IROS 2025.</li>
             </ul>
           </td>
@@ -79,7 +83,59 @@
         <tr>
           <td colspan="2" style="padding:12px 16px 4px;">
             <h2 style="margin:0;">Selected Publications</h2>
-            <p style="font-size:13px;color:#6b7785;margin:4px 0 0;">* indicates equal contribution</p>
+            <p style="font-size:13px;color:#6b7785;margin:4px 0 0;">* indicates equal contribution, &dagger; indicates corresponding author</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="padding:16px;width:30%;vertical-align:middle">
+            <img src="images/usdcraft.jpg" style="width:100%;height:90px;object-fit:cover;border-radius:8px;" alt="USDCraft">
+          </td>
+          <td style="padding:8px;width:70%;vertical-align:middle">
+            <a href="https://arxiv.org/abs/2610.11322">
+              <span class="papertitle">USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation</span>
+            </a>
+            <br>
+            Chuanrui Zhang, <strong>Zaijia Yang</strong>, Duomin Wang, Lu Shi,
+            Daquan Zhou, Ruihua Zhang, Ziwei Wang
+            <br>
+            <em>ICLR</em>, 2027 &nbsp;
+            <br>
+            <a href="https://arxiv.org/abs/2610.11322">arXiv</a> /
+            <a href="https://nvlabs.github.io/USDCraft/v1/">Project Page</a> /
+            <a href="https://github.com/NVlabs/USDCraft/tree/v1">Code</a> /
+            <a href="https://huggingface.co/datasets/nvidia/USDCraft-10K">Dataset</a>
+            <p></p>
+            <p>
+              A framework where a pretrained LLM writes and revises executable programs to build
+              simulation-ready articulated assets, grounded in measured source geometry.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="padding:16px;width:30%;vertical-align:middle">
+            <img src="images/usdcraft_v2.jpg" style="width:100%;height:90px;object-fit:cover;border-radius:8px;" alt="USDCraft v2">
+          </td>
+          <td style="padding:8px;width:70%;vertical-align:middle">
+            <a href="https://arxiv.org/abs/2612.03411">
+              <span class="papertitle">USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</span>
+            </a>
+            <br>
+            Chuanrui Zhang, Duomin Wang, <strong>Zaijia Yang</strong>, Lu Shi,
+            Daquan Zhou, Ruihua Zhang, Ziwei Wang
+            <br>
+            <em>arXiv</em>, 2026 &nbsp;
+            <br>
+            <a href="https://arxiv.org/abs/2612.03411">arXiv</a> /
+            <a href="https://nvlabs.github.io/USDCraft/v2/">Project Page</a> /
+            <a href="https://github.com/NVlabs/USDCraft">Code</a> /
+            <a href="https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K">Dataset</a>
+            <p></p>
+            <p>
+              A coding agent generates rigid, rod, shell, and volume assets, and keeps every
+              simulation fix in its harness to improve later objects.
+            </p>
           </td>
         </tr>
 
@@ -89,7 +145,7 @@
           </td>
           <td style="padding:8px;width:70%;vertical-align:middle">
             <a href="https://www.arxiv.org/abs/2506.19842">
-              <span class="papertitle">ManiGaussian++: Dynamic Gaussian Splatting for Multi-task Bimanual Manipulation</span>
+              <span class="papertitle">ManiGaussian++: General Robotic Bimanual Manipulation with Hierarchical Gaussian World Model</span>
             </a>
             <br>
             Tengbo Yu<sup>*</sup>, Guanxing Lu<sup>*</sup>, <strong>Zaijia Yang</strong><sup>*</sup>,
@@ -99,13 +155,37 @@
             <em>IROS</em>, 2025 &nbsp;
             <br>
             <a href="https://www.arxiv.org/abs/2506.19842">arXiv</a> /
-            <a href="https://yangzaijia.github.io/manigaussian2.github.io/">Project Page</a> /
             <a href="https://github.com/yangzaijia/ManiGaussian_Bimanual">Code</a>
             <p></p>
             <p>
               A hierarchical Gaussian world model that tackles multi-task bimanual
               manipulation by modeling the spatiotemporal dynamics of two-arm interaction.
             </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" style="padding:20px 16px 4px;">
+            <h2 style="margin:0;">Other Publications</h2>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" style="padding:8px 16px;vertical-align:middle">
+            <a href="https://arxiv.org/abs/2609.01596">
+              <span class="papertitle">Facet-0: A Robotic Foundation Model for Contact-Rich Precise Manipulation</span>
+            </a>
+            <br>
+            Haoyuan Deng<sup>*</sup>, Haichao Liu<sup>*</sup>, Wenkai Guo<sup>*</sup>, Yuan Ling,
+            <strong>Zaijia Yang</strong>, Yuanjiang Xue, Haosheng Sun, Liangzi Wang,
+            Ziwei Wang<sup>&dagger;</sup>
+            <br>
+            <em>arXiv</em>, 2026 &nbsp;
+            <br>
+            <a href="https://arxiv.org/abs/2609.01596">arXiv</a> /
+            <a href="https://pine-lab-ntu.github.io/facet-0/">Project Page</a> /
+            <a href="https://github.com/PINE-Lab-NTU/FACET">Code</a> /
+            <a href="https://huggingface.co/datasets/Pinelab/ManuFacet-1K">Dataset</a>
           </td>
         </tr>
 
